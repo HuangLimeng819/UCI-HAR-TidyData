@@ -231,9 +231,10 @@ windows from 21 volunteers and 2,947 test windows from 9 volunteers; the two
 subject groups are disjoint, and this project combines all 30 for the merged
 data set.
 
-## Contributs
+Contributors
+====================
 
-Davide Anguita, Alessandro Ghio, Luca Oneto, Xavier Parra and Jorge L.
-Reyes-Ortiz. Human Activity Recognition on Smartphones using a Multiclass
-Hardware-Friendly Support Vector Machine. International Workshop of Ambient
-Assisted Living (IWAAL 2012), Vitoria-Gasteiz, Spain, December 2012.
+* [Jeff Leek](http://biostat.jhsph.edu/~jleek/) - Wrote the initial version.
+* [L. Collado-Torres](http://bit.ly/LColladoTorres) - Fixed typos, added links.
+* [Nick Reich](http://people.umass.edu/nick/) - Added tips on storing data as text.
+* [Nick Horton](https://www.amherst.edu/people/facstaff/nhorton) - Minor wording suggestions.
