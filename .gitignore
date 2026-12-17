@@ -1,0 +1,11 @@
+# Downloaded archive and extracted raw data (recreated by run_analysis.R)
+data/raw/
+
+# R session and project-local files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Operating-system and editor artifacts
+.DS_Store
+Thumbs.db
